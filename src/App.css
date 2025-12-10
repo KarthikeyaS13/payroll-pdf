@@ -1,0 +1,322 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.pdf-button {
+  background-color: rgb(239, 77, 77);
+  color: white;
+  padding: 0.4rem;
+  margin: 1rem;
+  border-radius: 5px;
+  border: none;
+  font-size: medium;
+  cursor: pointer;
+}
+.btn-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pdf-button:hover {
+  background-color: rgb(204, 68, 68);
+}
+
+/* Header */
+.logo-image {
+  height: 9rem;
+  width: 9rem;
+  margin-top: 15px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  margin-left: 40px;
+}
+
+.gate-text {
+  margin-left: 10px;
+  font-family: Segoe UI, sans-serif;
+  font-weight: 500;
+}
+
+.header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 2rem;
+}
+
+/* Pays row */
+.pays-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+}
+.pays {
+  display: flex;
+  flex-direction: column;
+  margin-right: 25px;
+}
+
+/* Section Layout */
+.section {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.left {
+  width: 35%;
+  flex-grow: 2;
+}
+
+.right {
+  border-left: 3px solid rgb(96, 150, 20);
+  padding: 8px;
+  width: 40vw;
+  height: fit-content;
+  margin-top: 30px;
+}
+
+.span{
+  margin-left: 5px;
+  font-size: 10px;
+  color: #666;
+  font-weight: 300;
+}
+
+.second-right {
+  border-left: 3px solid #eeb1ab;
+  padding: 8px;
+  width: 40vw;
+  margin-top: 5rem;
+}
+
+/* Employee Details */
+.employee-box {
+  width: 70%;
+  margin-left: 30px;
+  font-size: 20px;
+}
+
+.emp-item {
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.emp-item span {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 3px;
+  color: #000;
+}
+
+/* Salary Table */
+.salary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.salary-table th {
+  background: #f3f6f9;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #444;
+}
+
+.salary-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.salary-table tr:last-child td {
+  border-bottom: none;
+}
+
+.row-highlight td,
+.row-highlight th{
+  background: linear-gradient(to right, #f9fff5 0%, #ffffff 100%);
+}
+
+.salary-table .total-row td {
+  font-weight: bold;
+  background: #f9fff5;
+  color: #2e7d32;
+  border-top: 2px solid #d6f3d1;
+}
+
+.total-row-deductions {
+  background-color: #f8f4f4;
+  border-top: 2px solid #e2aeae;
+}
+
+.tables-grid {
+  flex-grow: 1;
+}
+
+/* Indicators */
+.dot {
+  height: 3px;
+  width: 2px;
+  background-color: rgb(198, 33, 33);
+}
+
+.dot-green {
+  height: 2px;
+  width: 2px;
+  background-color: rgb(12, 87, 12);
+}
+
+.dot-blue {
+  background-color: rgb(38, 25, 222);
+}
+
+/* Yearly Tax */
+.yearly-tax-income {
+  width: 90%;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  padding-left: 1rem;
+  border-left: 3px solid rgb(38, 25, 222);
+  margin-left: 3rem;
+}
+
+.taxable-income {
+  padding-top: 10px;
+  width: 90%;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  padding-left: 1rem;
+  border-left: 3px solid rgb(154, 213, 175);
+  margin-left: 3rem;
+}
+
+.taxable-income-2025 {
+  padding-top: 10px;
+  width: 90%;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  padding-left: 1rem;
+  border-left: 3px solid #eeb1ab;
+  margin-left: 3rem;
+}
+
+/* Row colors */
+.row-red th,
+.row-red td {
+  background: linear-gradient(to right, #fff6f5 0%, #ffffff 100%);
+}
+
+.row-purple th,
+.row-purple td
+{
+  background: linear-gradient(to right, #f7f5ff 0%, #ffffff 100%);
+  font-weight: bold;
+}
+
+.total-row-purple {
+  border-top: 2px solid rgb(171, 169, 243);
+}
+
+/* Print Area */
+.print-area {
+  width: 100%;
+}
+
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  .pdf-button,
+  .btn-center {
+    display: none !important;
+  }
+
+  body {
+    font-size: 0.9rem !important;
+  }
+
+  .header {
+    display: flex !important;
+    justify-content: space-between !important;
+    margin-bottom: 1.5rem !important;
+    page-break-inside: avoid !important;
+  }
+
+  .header-left img {
+    height: 5rem !important;
+    width: 5rem !important;
+  }
+
+  .gate-text {
+    font-size: 0.8rem !important;
+    white-space: nowrap !important;
+  }
+
+  .header-right {
+    font-size: 0.5rem !important;
+    white-space: nowrap !important;
+  }
+
+  .section,
+  .pays-col,
+  .left,
+  .right,
+  .second-right,
+  .yearly-tax-income {
+    width: 100% !important;
+    page-break-inside: avoid !important;
+  }
+
+ 
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    page-break-inside: avoid !important;
+  }
+
+  th,
+  td {
+    font-size: 0.8rem !important;
+    padding: 0.4rem !important;
+  }
+}
